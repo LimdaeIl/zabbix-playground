@@ -105,6 +105,14 @@ services:
     networks:
       - zbx-net
 
+  snmp-sim:
+    image: polinux/snmpd
+    container_name: snmp-sim
+    ports:
+      - "1161:161/udp"
+    networks:
+      - zbx-net
+      
 volumes:
   app_mysql_data:
   zabbix_mysql_data:
